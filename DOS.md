@@ -7,6 +7,7 @@
 ***
 ![pctrl_dos](http://i.imgur.com/7N9KpvW.png)
 <ul>
+####The control menus
 <li><p>The Energie menu is common to all layers:</p>
 <ul>
 <li>Emin (eV) : The minimum value of the x-axis. If null the Emin value is automatically calculated.</li>
