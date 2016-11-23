@@ -36,7 +36,7 @@
 ####The Plot
 ![plot](http://i.imgur.com/4OyZWYD.png)
 <ul>
-<li><p>Plot type : Plot DOS as line, spline, area, area-spline and points</p></li>
+<li><p>The DOS can be ploted as line, spline, area, area-spline and points</p></li>
 <li><p>The plot can be saved in png format or svg vectorial format. In the last case the plot can be modified by any vector graphics editors (Inkscape for instance)</p></li>
 <li><p>Plot Control button allows to display the The Plot Control menu to modify the chart</p></li>
 <li><p>When you overflow a plot with the mouse  an DATA icon (on the left-top of the plot) will appear. This icon allows to display data</p></li>
