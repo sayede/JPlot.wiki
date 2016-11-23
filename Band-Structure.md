@@ -43,6 +43,7 @@
 </ul>
 </li>
 
+<li><p>Color the inset zone : Add a colored bands stretching across common energy interval for the chart  and the inset chart.</p></li>
 </ul>
 
 </li>
