@@ -3,7 +3,9 @@
 
 2. Select the desired number of layers (plots/page) and click on Next. In this example I chose two layers (1X2)
 
-3. For each layer (here Plot 1 and Plot2) select and insert (with the green button/right arrow) the DOS(s), to be plotted, in the windows named Plot 1 or Plot 2. To remove a DOS from the Plot 1 for example, select the desired DOS and click on the red button/left arrow
+3. For each layer (here Plot 1 and Plot2) select and insert (with the green button/right arrow) the DOS(s), to be plotted, in the windows named Plot 1 or Plot 2. To remove a DOS from the Plot 1 for example, select the desired DOS and click on the red button/left arrow.
+
+4. Once the different parameters sets (energies, etc...)  click on the plot button
 
 ***
 ![pctrl_dos](http://i.imgur.com/7N9KpvW.png)
@@ -35,7 +37,7 @@
 </li>
 </ul>
 ***
-4. Once the different parameters sets (energies, etc...)  click on the plot button
+
 
 ***
 ![plot](http://i.imgur.com/4OyZWYD.png)
