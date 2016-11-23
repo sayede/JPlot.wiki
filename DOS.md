@@ -26,11 +26,8 @@
 </li>
 <li><p>The Font menu is common to all layers:</p>
 <ul>
-<li>Min 1: The minimum value of the y-axis of the layer 1. If null the Emin value is automatically calculated.</li>
-<li>Max 1: The maximum value of the y-axis of the layer 1. If null the Emax value is automatically calculated.</li>
-<li>Break min 1: The point where the break starts on the y-axis of the layer 1.</li>
-<li>Break max 1: The point where the break ends on the y-axis of the layer 1.</li>
-<li>Break value 1: A number indicating how much space should be left between the start and the end of the break.</li>
+<li>Label Font Size: Control size of the police.</li>
+<li>Title Font Size: Control size of the police.</li>
 </ul>
 </li>
 
