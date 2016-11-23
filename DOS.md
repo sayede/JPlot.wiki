@@ -38,4 +38,7 @@
 <ul>
 <li><p>Plot type : Plot DOS as line, spline, area, area-spline and points</p></li>
 <li><p>The plot can be saved in png format or svg vectorial format. In the last case the plot can be modified by any vector graphics editors (Inkscape for instance)</p></li>
-
+<li><p>Plot Control button allows to display the The Plot Control menu to modify the chart</p></li>
+<li><p>The horizontal, vertical and down-right grip icon allow to resize the chart</p></li>
+<li><p>To change the color, type, and thickness of the lines. A double click on the desired  DOSwill  displays the following menu:</p></li>
+</ul>
