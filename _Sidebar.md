@@ -1,8 +1,5 @@
 <div class="boxed-group-inner wiki-auxiliary-content wiki-auxiliary-content-no-bg">
-  <ul>
-     <li><strong><a href="/sayede/JPlot/wiki" class="wiki-page-link">Home</a></strong></li>
-  </ul>
- <ul>
+   <ul>
      <li><strong><a href="/sayede/JPlot/wiki/Band-Structure" class="wiki-page-link">Band Structure</a></strong></li>
 <ul>
      <li><strong><a href="/sayede/JPlot/wiki/Band-Structure#the-plot-control-menus" class="wiki-page-link">The Plot Control Menu</a></strong></li>
