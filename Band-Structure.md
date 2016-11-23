@@ -27,4 +27,12 @@
 <li>E<sub>F</sub>: Control the Fermi Energy line color and style.</li>
 </ul>
 </li>
+<li><p>Add an inset button, display a menu which allows to add an inset chart</p>
+<ul>
+<li>Line color: Control the band structure color.</li>
+<li>Line width: Control the band structure width.</li>
+<li>E<sub>F</sub>: Control the Fermi Energy line color and style.</li>
+</ul>
+
+</li>
 </ul>
