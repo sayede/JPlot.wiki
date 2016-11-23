@@ -4,6 +4,10 @@
   </ul>
  <ul>
      <li><strong><a href="/sayede/JPlot/wiki/Band-Structure" class="wiki-page-link">Band Structure</a></strong></li>
+<ul>
+     <li><strong><a href="/sayede/JPlot/wiki/Band-Structure#the-plot-control-menus" class="wiki-page-link">The Plot Control Menu</a></strong></li>
+     <li><strong><a href="/sayede/JPlot/wiki/Band-Structure#the-plot" class="wiki-page-link">The Plot</a></strong></li>
+     </ul>
 </ul>
 <ul>
      <li><strong><a href="/sayede/JPlot/wiki/DOS" class="wiki-page-link">DOS</a></strong></li>
