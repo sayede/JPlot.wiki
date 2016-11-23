@@ -35,4 +35,7 @@
 </ul>
 ####The Plot
 ![plot](http://i.imgur.com/4OyZWYD.png)
+<ul>
+<li><p>Plot type : Plot DOS as line, spline, area, area-spline and points</p></li>
+<li><p>The plot can be saved in png format or svg vectorial format. In the last case the plot can be modified by any vector graphics editors (Inkscape for instance)</p></li>
 
