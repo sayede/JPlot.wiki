@@ -27,11 +27,22 @@
 <li>E<sub>F</sub>: Control the Fermi Energy line color and style.</li>
 </ul>
 </li>
-<li><p>Add an inset button, display a menu which allows to add an inset chart</p>
+<li><p>Add an inset button : display a menu which allows to add an inset chart</p>
 <ul>
-<li>Line color: Control the band structure color.</li>
-<li>Line width: Control the band structure width.</li>
-<li>E<sub>F</sub>: Control the Fermi Energy line color and style.</li>
+
+<li><p>The Font menu:</p>
+<ul>
+<li>Label Font Size: Control size of the inset-police.</li>
+<li>Title Font Size: Control size of the inset-police.</li>
+</ul>
+</li>
+<li><p>The Energie menu:</p>
+<ul>
+<li>Emin (eV) : The minimum value of the inset-y-axis. If null the Emin value is automatically calculated.</li>
+<li>Emax (eV) : The maximum value of the inset-y-axis. If null the Emax value is automatically calculated.</li>
+</ul>
+</li>
+
 </ul>
 
 </li>
