@@ -14,10 +14,17 @@
 <li>Break value(eV) : A number indicating how much space should be left between the start and the end of the break.</li>
 </ul>
 </li>
-<li><p>The Font menu is common to all layers:</p>
+<li><p>The Font menu:</p>
 <ul>
 <li>Label Font Size: Control size of the police.</li>
 <li>Title Font Size: Control size of the police.</li>
+</ul>
+</li>
+<li><p>The Lines:</p>
+<ul>
+<li>Line color: Control the band structure color.</li>
+<li>Line width: Control the band structure width.</li>
+<li>E<sub>F</sub>: Control the Fermi Energy line color and style.</li>
 </ul>
 </li>
 </ul>
