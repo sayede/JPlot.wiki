@@ -1,6 +1,6 @@
 ###To plot Band Structure
 <ol>
-<li><p>From w2web, click on JSplot button under the Band Structure TASK</p></li>
+<li><p>From w2web, click on JPlot button under the Band Structure TASK</p></li>
 </ol>
 ####The Plot Control Menus
 ![pctrl_dos](http://i.imgur.com/ESOgf3s.png)
