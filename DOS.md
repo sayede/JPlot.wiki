@@ -1,4 +1,4 @@
->The interface for Density of states and Optical properties plotting are similar.
+    The interface for Density of states and Optical properties plotting are similar.
 ###To plot Density of states
 <ol>
 <li><p>From w2web, click on JPlot button under the DOS TASK</p></li>
