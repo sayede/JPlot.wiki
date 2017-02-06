@@ -13,5 +13,15 @@
      <li><strong><a href="/sayede/JPlot/wiki/DOS#the-plot" class="wiki-page-link">The Plot</a></strong></li>
      </ul>
   </ul>
+
+<ul>
+     <li><strong><a href="/sayede/JPlot/wiki/RHO" class="wiki-page-link">Electron density plots </a></strong></li>
+     <ul>
+     <li><strong><a href="/sayede/JPlot/wiki/RHO#the-plot-control-menus" class="wiki-page-link">The Plot Control Menu</a></strong></li>
+     <li><strong><a href="/sayede/JPlot/wiki/RHO#the-plot" class="wiki-page-link">The Plot</a></strong></li>
+     </ul>
+  </ul>
+
+
 </div>
 
