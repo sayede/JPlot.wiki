@@ -32,8 +32,8 @@
 </ul>
 ![pctrl_2D](http://i.imgur.com/RzK2Y7d.png)
 ####The Plot 
-![rho_2D](http://i.imgur.com/h7lPc16.png)
-![rho_3D](http://i.imgur.com/G285hN0.png)
+
+
 <ul>
 <li>The horizontal, vertical and down-right grip icon allow to resize the chart</li>
 </ul>
@@ -41,8 +41,9 @@
 <ul>
 <li>3D plot</li></ul>
 ![ctrl_3D](http://i.imgur.com/iJ2C1kE.png)
-
+![rho_3D](http://i.imgur.com/G285hN0.png)
 
 <ul>
 <li>2D plot</li></ul>
 ![ctrl_2D](http://i.imgur.com/IBQeysU.png)
+![rho_2D](http://i.imgur.com/h7lPc16.png)
