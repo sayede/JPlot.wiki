@@ -12,8 +12,8 @@
 <ul>
 <li>  The color mapping can be reversed by the toggle button (Normal/Reversed)</li>
 </li><br>
-<li>The 3D sub menu : 
 ![pctrl_3D](http://i.imgur.com/Z4kfQUI.png)
+<li>The 3D sub menu : 
 <ul>
 <li>Surface : Display or hide the 3D surface</li>
 <li>Opacity : Display opaque or translucent 3D surface</li>
