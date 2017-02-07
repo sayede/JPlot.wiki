@@ -21,6 +21,7 @@
 </ul>
 </li><br>
 ![pctrl_3D](http://i.imgur.com/Z4kfQUI.png)
+![rho_3D](http://i.imgur.com/G285hN0.png)
 <li>The 2D sub menu :
 <ul>
 <li>Line width : Sets the contour line width (in px).</li>
@@ -31,6 +32,7 @@
 </li>
 </ul>
 ![pctrl_2D](http://i.imgur.com/RzK2Y7d.png)
+![rho_2D](http://i.imgur.com/h7lPc16.png)
 ####The Plot 
 
 
@@ -39,15 +41,19 @@
 </ul>
 
 <ul>
-<li>3D plot</li>:
+<li>3D plot :</li>
 <ul>
-<li>Zoom, Pan, and Hover Controls in Plotly Graphs</li>
+<li>Zoom, Pan, orbital rotation and turntable rotation</li>
 </ul>
 </ul>
 ![ctrl_3D](http://i.imgur.com/iJ2C1kE.png)
-![rho_3D](http://i.imgur.com/G285hN0.png)
+
 
 <ul>
-<li>2D plot</li></ul>
+<li>2D plot</li>
+<ul>
+<li>Zoom, Pan, Zoom in, Zoom out, Autoscale and Reset axes</li>
+</ul>
+</ul>
 ![ctrl_2D](http://i.imgur.com/IBQeysU.png)
-![rho_2D](http://i.imgur.com/h7lPc16.png)
+
