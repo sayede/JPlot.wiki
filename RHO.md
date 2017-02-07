@@ -35,6 +35,14 @@
 
 <ul>
 <li>The horizontal, vertical and down-right grip icon allow to resize the chart</li>
+</ul>
+
+<ul>
 <li>3D plot</li>
+![ctrl_3D](http://i.imgur.com/iJ2C1kE.png)
+</ul>
+
+<ul>
 <li>2D plot</li>
+![ctrl_2D](http://i.imgur.com/IBQeysU.png)
 </ul>
