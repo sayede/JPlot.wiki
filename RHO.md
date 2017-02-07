@@ -5,15 +5,9 @@
 ####The Plot Control Menus
 
 <ul>
-<li><p>Plot type: Choose between 3D or 2D plot</p>
-<ul>
-<li>Emin (eV) : The minimum value of the y-axis. If null the Emin value is automatically calculated.</li>
-<li>Emax (eV) : The maximum value of the y-axis. If null the Emax value is automatically calculated.</li>
-<li>Break min(eV) : The point where the break starts on the y-axis.</li>
-<li>Break max(eV) : The point where the break ends on the y-axis.</li>
-<li>Break value(eV) : A number indicating how much space should be left between the start and the end of the break.</li>
-</ul>
-</li>
+<li><p>Plot type: Allows to choose between 2D or 3D plots</p></li>
+<li>&#961;<sub>min</sub> :  minimum grid values</li>
+
 <li><p>The Font menu:</p>
 <ul>
 <li>Label Font Size: Control size of the police.</li>
