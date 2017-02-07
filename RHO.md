@@ -38,11 +38,10 @@
 </ul>
 
 <ul>
-<li>3D plot</li>
+<li>3D plot</li></ul>
 ![ctrl_3D](http://i.imgur.com/iJ2C1kE.png)
-</ul>
+
 
 <ul>
-<li>2D plot</li>
+<li>2D plot</li></ul>
 ![ctrl_2D](http://i.imgur.com/IBQeysU.png)
-</ul>
