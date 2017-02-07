@@ -5,7 +5,7 @@
 ####The Plot Control Menus
 
 <ul>
-<li><p>The Energie menu:</p>
+<li><p>Plot type: Choose between 3D or 2D plot</p>
 <ul>
 <li>Emin (eV) : The minimum value of the y-axis. If null the Emin value is automatically calculated.</li>
 <li>Emax (eV) : The maximum value of the y-axis. If null the Emax value is automatically calculated.</li>
