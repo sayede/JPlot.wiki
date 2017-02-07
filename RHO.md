@@ -1,4 +1,4 @@
-###To plot Electron density 
+###To plot Electron density &#961;
 <ol>
 <li><p>From w2web, click on JPlot button under Electron density plots TASK</p></li>
 </ol>
@@ -6,9 +6,9 @@
 
 <ul>
 <li><p>Plot type: Allows to choose between 2D or 3D plots</p></li>
-<li>&#961;<sub>min</sub> :  minimum &#961; value</li>
-<li>&#961;<sub>max</sub> :  maximum &#961; value</li>
-<li>&Delta;&#961; :  &Delta;&#961; value</li>
+<li>&#961;<sub>min</sub> :  Starting &#961; value</li>
+<li>&#961;<sub>max</sub> :  Sets the end &#961; value.  Must be more than &#961;<sub>min</sub></li>
+<li>&Delta;&#961; : Sets the step between each &#961; level. Must be positive, it will be calculated automatically if equal to zero.  </li>
 
 <li><p>The Font menu:</p>
 <ul>
