@@ -3,7 +3,8 @@
 <li><p>From w2web, click on JPlot button under Electron density plots TASK</p></li>
 </ol>
 ####The Plot Control Menus
-
+![pctrl_3D](http://i.imgur.com/Z4kfQUI.png)
+![pctrl_2D](http://i.imgur.com/RzK2Y7d.png)
 <ul>
 <li>Plot type: Allows to choose between 2D or 3D plots.</li><br>
 <li>&#961;<sub>min</sub> :  Sets the starting &#961; value.</li>
