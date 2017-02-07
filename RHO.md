@@ -26,6 +26,6 @@
 <ul>
 <li>Line width : Sets the contour line width (in px).</li>
 <li>Coloring: Determines the coloring method showing the contour values. If "fill", coloring is done evenly between each contour level. If "heatmap", a heatmap gradient coloring is applied between each contour level. If "lines", coloring is done on the contour lines (the "Colorscale" is used for contours color).
-  <ul><li>Line Color : Contours color for "fill" or "heatmap" option</li></ul>
+  <ul><li>Line Color : Contours color for "fill" or "heatmap" option.</li></ul>
 </li>
 </ul>
