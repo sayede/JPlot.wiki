@@ -17,6 +17,8 @@
 <ul>
 <li>Surface : Display or hide the 3D surface</li>
 <li>Opacity : Display opaque or translucent 3D surface</li>
+<li>XY Background :  Display or hide the  XY Background </li>
+  <ul><li>Color : XY Background color </li></ul>
 </ul>
 </li>
 
