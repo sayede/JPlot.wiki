@@ -22,4 +22,10 @@
 </ul>
 </li>
 
+<li>The 2D sub menu :
+<ul>
+<li>Line width : Display or hide the 3D surface</li>
+<li>Coloring: Display opaque or translucent 3D surface 
+  <ul><li>Line Color : XY Background color </li></ul>
+</li>
 </ul>
