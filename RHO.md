@@ -20,7 +20,7 @@
 <li>XY Background :  Display or hide the  XY Background </li>
   <ul><li>Color : XY Background color </li></ul>
 </ul>
-</li>
+</li><br>
 
 <li>The 2D sub menu :
 <ul>
