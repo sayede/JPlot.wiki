@@ -12,7 +12,6 @@
 <ul>
 <li>  The color mapping can be reversed by the toggle button (Normal/Reversed)</li>
 </li><br>
-![pctrl_3D](http://i.imgur.com/Z4kfQUI.png)
 <li>The 3D sub menu : 
 <ul>
 <li>Surface : Display or hide the 3D surface</li>
@@ -21,7 +20,7 @@
   <ul><li>Color : XY Background color </li></ul>
 </ul>
 </li><br>
-![pctrl_2D](http://i.imgur.com/RzK2Y7d.png)
+![pctrl_3D](http://i.imgur.com/Z4kfQUI.png)
 <li>The 2D sub menu :
 <ul>
 <li>Line width : Sets the contour line width (in px).</li>
@@ -30,9 +29,8 @@
 </li>
 </ul>
 </li>
-
 </ul>
-
+![pctrl_2D](http://i.imgur.com/RzK2Y7d.png)
 ####The Plot 
 
 <ul>
