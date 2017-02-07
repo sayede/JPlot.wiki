@@ -29,6 +29,9 @@
   <ul><li>Line Color : Contours color for "fill" or "heatmap" option.</li></ul>
 </li>
 </ul>
+</li>
+
+</ul>
 
 ####The Plot 
 
