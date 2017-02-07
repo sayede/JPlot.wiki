@@ -12,7 +12,7 @@
 <ul>
 <li>  The color mapping can be reversed by the toggle button (Normal/Reversed)</li>
 </li><br>
-<li>The 3D sub menu :
+<li>The 3D sub menu : 
 ![pctrl_3D](http://i.imgur.com/Z4kfQUI.png)
 <ul>
 <li>Surface : Display or hide the 3D surface</li>
@@ -21,9 +21,8 @@
   <ul><li>Color : XY Background color </li></ul>
 </ul>
 </li><br>
-
-<li>The 2D sub menu :
 ![pctrl_2D](http://i.imgur.com/RzK2Y7d.png)
+<li>The 2D sub menu :
 <ul>
 <li>Line width : Sets the contour line width (in px).</li>
 <li>Coloring: Determines the coloring method showing the contour values. If "fill", coloring is done evenly between each contour level. If "heatmap", a heatmap gradient coloring is applied between each contour level. If "lines", coloring is done on the contour lines (the "Colorscale" is used for contours color).
