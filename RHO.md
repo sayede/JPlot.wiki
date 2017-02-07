@@ -29,3 +29,9 @@
   <ul><li>Line Color : Contours color for "fill" or "heatmap" option.</li></ul>
 </li>
 </ul>
+
+####The Plot 
+
+<ul>
+<li>The horizontal, vertical and down-right grip icon allow to resize the chart</li>
+</ul>
