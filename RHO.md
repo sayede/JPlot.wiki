@@ -5,18 +5,18 @@
 ####The Plot Control Menus
 
 <ul>
-<li>Plot type: Allows to choose between 2D or 3D plots.</li>
+<li>Plot type: Allows to choose between 2D or 3D plots.</li><br>
 <li>&#961;<sub>min</sub> :  Sets the starting &#961; value.</li>
 <li>&#961;<sub>max</sub> :  Sets the end &#961; value.  Must be more than &#961;<sub>min</sub>.</li>
-<li>&Delta;&#961; : Sets the step between each &#961; level. Must be positive, it will be calculated automatically if equal to zero.</li>
+<li>&Delta;&#961; : Sets the step between each &#961; level. Must be positive, it will be calculated automatically if equal to zero.</li><br>
 <li>Colorscale: Sets the color map (isolines) based on the following palette : Greys, YlGnBu, Greens, YlOrRd, Bluered, RdBu, Reds, Blues, Picnic, Rainbow, Portland, Jet, Hot, Blackbody, Earth, Electric, Viridis 
 <ul>
 <li>  The color mapping can be reversed by the toggle button (Normal/Reversed)</li>
-</li>
-<br>
+</li><br>
 <li>The 3D sub menu :
 <ul>
 <li>Surface : Display or hide the 3D surface</li>
+<li>Opacity : Display opaque or translucent 3D surface</li>
 </ul>
 </li>
 
