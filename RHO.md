@@ -35,6 +35,7 @@
 ![rho_2D](http://i.imgur.com/h7lPc16.png)
 ####The Plot 
 
+<ul>
 <li><p>The plot can be saved in png format or svg vectorial format. In the last case the plot can be modified by any vector graphics editors (Inkscape for instance)</p></li>
 <li><p>The horizontal, vertical and down-right grip icon allow to resize the chart</p></li>
 </ul>
