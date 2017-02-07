@@ -39,7 +39,11 @@
 </ul>
 
 <ul>
-<li>3D plot</li></ul>
+<li>3D plot</li>:
+<ul>
+<li>Zoom, Pan, and Hover Controls in Plotly Graphs</li>
+</ul>
+</ul>
 ![ctrl_3D](http://i.imgur.com/iJ2C1kE.png)
 ![rho_3D](http://i.imgur.com/G285hN0.png)
 
