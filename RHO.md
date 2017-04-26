@@ -1,8 +1,9 @@
-###To plot Electron density &#961;
+### To plot Electron density &#961;
 <ol>
 <li><p>From w2web, click on JPlot button under Electron density plots TASK</p></li>
 </ol>
-####The Plot Control Menus
+
+#### The Plot Control Menus
 <ul>
 <li>Plot type: Allows to choose between 2D or 3D plots.</li><br>
 <li>&#961;<sub>min</sub> :  Sets the starting &#961; value.</li>
@@ -20,8 +21,10 @@
   <ul><li>Color : XY Background color </li></ul>
 </ul>
 </li><br>
-![pctrl_3D](http://i.imgur.com/Z4kfQUI.png)
-![rho_3D](http://i.imgur.com/G285hN0.png)
+
+[[https://sayede.github.io/JPlot/images/Z4kfQUI.png|alt=pctrl_dos]]
+[[https://sayede.github.io/JPlot/images/G285hN0.png|alt=pctrl_dos]]
+
 <li>The 2D sub menu :
 <ul>
 <li>Line width : Sets the contour line width (in px).</li>
@@ -31,9 +34,11 @@
 </ul>
 </li>
 </ul>
-![pctrl_2D](http://i.imgur.com/RzK2Y7d.png)
-![rho_2D](http://i.imgur.com/h7lPc16.png)
-####The Plot 
+[[https://sayede.github.io/JPlot/images/RzK2Y7d.png|alt=pctrl_dos]]
+[[https://sayede.github.io/JPlot/images/h7lPc16.png|alt=pctrl_dos]]
+
+
+#### The Plot 
 
 <ul>
 <li><p>The plot can be saved in png format or svg vectorial format. In the last case the plot can be modified by any vector graphics editors (Inkscape for instance)</p></li>
@@ -46,8 +51,8 @@
 <li>Zoom, Pan, orbital rotation and turntable rotation</li>
 </ul>
 </ul>
-![ctrl_3D](http://i.imgur.com/iJ2C1kE.png)
 
+[[https://sayede.github.io/JPlot/images/iJ2C1kE.png|alt=pctrl_dos]]
 
 <ul>
 <li>2D plot</li>
@@ -55,5 +60,6 @@
 <li>Zoom, Pan, Zoom in, Zoom out, Autoscale and Reset axes</li>
 </ul>
 </ul>
-![ctrl_2D](http://i.imgur.com/IBQeysU.png)
+[[https://sayede.github.io/JPlot/images/IBQeysU.png|alt=pctrl_dos]]
+
 
