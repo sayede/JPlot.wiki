@@ -1,4 +1,4 @@
-###To plot Band Structure
+## To plot Band Structure
 <ol>
 <li><p>From w2web, click on JPlot button under the Band Structure TASK</p></li>
 </ol>
