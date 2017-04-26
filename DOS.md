@@ -1,5 +1,5 @@
     The interface for Density of states and Optical properties plotting are similar.
-###To plot Density of states
+### To plot Density of states
 <ol>
 <li><p>From w2web, click on JPlot button under the DOS TASK</p></li>
 <li><p>Select the desired number of layers (plots/page) and click on Next. In this example I chose two layers (1X2)</p></li>
