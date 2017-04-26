@@ -4,6 +4,7 @@
 </ol>
 ####The Plot Control Menus
 ![pctrl_dos](https://sayede.github.io/JPlot/images/ESOgf3s.png)
+![pctrl_dos](https://sayede.github.io/JPlot/images/ESOgf3s.png)
 <ul>
 <li><p>The Energie menu:</p>
 <ul>
