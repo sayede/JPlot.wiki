@@ -6,7 +6,8 @@
 <li><p>For each layer (here Plot 1 and Plot2) select and insert (with the green button/right arrow) the DOS(s), to be plotted, in the windows named Plot 1 or Plot 2. To remove a DOS from the Plot 1 for example, select the desired DOS and click on the red button/left arrow.</p></li>
 <li><p>Once the different parameters sets (energies, etc...)  click on the plot button</p></li>
 </ol>
-####The Plot Control Menus
+
+#### The Plot Control Menus
 
 [[https://sayede.github.io/JPlot/images/7N9KpvW.png|alt=pctrl_dos]]
 <ul>
@@ -35,7 +36,8 @@
 </ul>
 </li>
 </ul>
-####The Plot
+
+#### The Plot
 
 [[https://sayede.github.io/JPlot/images/4OyZWYD.png|alt=pctrl_dos]]
 <ul>
