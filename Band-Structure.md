@@ -1,8 +1,5 @@
 ### To plot Band Structure
-<ol>
-<li><p>From w2web, click on JPlot button under the Band Structure TASK</p></li>
-</ol>
-### To plot Band Structure
+* From w2web, click on JPlot button under the Band Structure TASK
 ### The Plot Control Menus
 [[https://sayede.github.io/JPlot/images/ESOgf3s.png|alt=pctrl_dos]]
 <ul>
