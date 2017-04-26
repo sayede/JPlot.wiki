@@ -3,7 +3,7 @@
 <li><p>From w2web, click on JPlot button under the Band Structure TASK</p></li>
 </ol>
 ####The Plot Control Menus
-![pctrl_dos](http://i.imgur.com/ESOgf3s.png)
+![pctrl_dos](https://sayede.github.io/JPlot/images/ESOgf3s.png)
 <ul>
 <li><p>The Energie menu:</p>
 <ul>
@@ -47,10 +47,10 @@
 </ul>
 </li>
 </ul>
-![pctrl_dos](http://i.imgur.com/dceWeu4.png)
+![pctrl_dos](https://sayede.github.io/JPlot/images/dceWeu4.png)
 ####The Plot
 <ul>
 <li><p>The plot can be saved in png format or svg vectorial format. In the last case the plot can be modified by any vector graphics editors (Inkscape for instance)</p></li>
 <li><p>The horizontal, vertical and down-right grip icon allow to resize the chart</p></li>
 </ul>
-![pctrl_dos](http://i.imgur.com/zzjFcVR.png)
+![pctrl_dos](https://sayede.github.io/JPlot/images/zzjFcVR.png)
