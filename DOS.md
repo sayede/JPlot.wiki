@@ -7,7 +7,8 @@
 <li><p>Once the different parameters sets (energies, etc...)  click on the plot button</p></li>
 </ol>
 ####The Plot Control Menus
-![pctrl_dos](http://i.imgur.com/7N9KpvW.png)
+
+[[https://sayede.github.io/JPlot/images/7N9KpvW.png|alt=pctrl_dos]]
 <ul>
 <li><p>The Energie menu is common to all layers:</p>
 <ul>
@@ -35,7 +36,8 @@
 </li>
 </ul>
 ####The Plot
-![plot](http://i.imgur.com/4OyZWYD.png)
+
+[[https://sayede.github.io/JPlot/images/4OyZWYD.png|alt=pctrl_dos]]
 <ul>
 <li><p>The DOS can be ploted as line, spline, area, area-spline and points</p></li>
 <li><p>The plot can be saved in png format or svg vectorial format. In the last case the plot can be modified by any vector graphics editors (Inkscape for instance)</p></li>
@@ -45,4 +47,5 @@
 <li><p>The horizontal, vertical and down-right grip icon allow to resize the chart</p></li>
 <li><p>To change the color, type, and thickness of the lines. A double click on the desired  DOSwill  displays the following menu:</p></li>
 </ul>
-![lines](http://i.imgur.com/sooYkiE.png)
+
+[[https://sayede.github.io/JPlot/images/sooYkiE.png|alt=pctrl_dos]]
