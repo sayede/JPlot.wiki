@@ -3,7 +3,7 @@
 <li><p>From w2web, click on JPlot button under the Band Structure TASK</p></li>
 </ol>
 ####The Plot Control Menus
-![pctrl_dos](https://sayede.github.io/JPlot/images/ESOgf3s.png)
+[[https://sayede.github.io/JPlot/images/ESOgf3s.png|alt=pctrl_dos]]
 <ul>
 <li><p>The Energie menu:</p>
 <ul>
