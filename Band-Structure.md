@@ -45,6 +45,7 @@ To plot Band Structure, from w2web click on JPlot button under the Band Structur
 </li>
 </ul>
 [[https://sayede.github.io/JPlot/images/dceWeu4.png|alt=pctrl_dos]]
+
 #### The Plot
 <ul>
 <li><p>The plot can be saved in png format or svg vectorial format. In the last case the plot can be modified by any vector graphics editors (Inkscape for instance)</p></li>
